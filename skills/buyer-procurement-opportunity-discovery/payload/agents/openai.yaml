@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "采购方商机挖掘助手"
+display_name_en: "Buyer Procurement Opportunity Discovery Assistant"
+short_description: "从公开采购公告中整理采购方需求线索、证据与原文入口"
+description: "依据采购意向、招标与中标公告中的已披露采购主体和需求，挖掘销售线索并说明来源和核验限制；不把历史记录视为未来采购承诺。"
+default_prompt: "使用 $buyer-procurement-opportunity-discovery 挖掘采购方商机线索，说明采购主体、公告信号、需求依据、核验状态和原文链接。"
+examples_zh:
+  - "查询近30天全国采购意向，按采购单位归纳可能的产品或服务需求，并给出原文链接。"
+  - "根据我提供的目标客户名单，整理其公开采购公告、近期需求信号和需要人工核验的事项。"
+  - "分析某地区近6个月的采购方公告样本，按行业和需求类别归纳线索，并说明数据覆盖限制。"
+examples_en:
+  - "Find nationwide procurement intentions from the past 30 days, group disclosed needs by buyer, and include source links."
+  - "Review public procurement notices for my target-account list and summarize recent need signals and items requiring verification."
+  - "Analyze a six-month sample of buyer notices in a region, grouping leads by industry and need while stating coverage limits."
+interface:
+  display_name: "采购方商机挖掘助手"
+  short_description: "从公开采购公告中整理采购方需求线索、证据与原文入口"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $buyer-procurement-opportunity-discovery 挖掘采购方商机线索，说明采购主体、公告信号、需求依据、核验状态和原文链接。"
